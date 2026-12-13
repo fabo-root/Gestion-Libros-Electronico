@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "id_libro": "1",
+    "cedula_usuario": "1852654025",
+    "fecha_inicio": "2026-12-06",
+    "fecha_vence": "2026-12-13",
+    "estado": "Activo"
+  },
+  {
+    "id": "2",
+    "id_libro": "3",
+    "cedula_usuario": "1854455205",
+    "fecha_inicio": "2026-12-06",
+    "fecha_vence": "2026-12-13",
+    "estado": "Activo"
+  },
+  {
+    "id": "3",
+    "id_libro": "4",
+    "cedula_usuario": "26512458",
+    "fecha_inicio": "2026-12-13",
+    "fecha_vence": "2026-12-20",
+    "estado": "Activo"
+  }
+]

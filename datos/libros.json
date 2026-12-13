@@ -4,6 +4,27 @@
     "titulo": "Romeo y Julieta",
     "autor": "william shakespeare",
     "isbn": "1457885215487",
+    "disponible": false
+  },
+  {
+    "id": "2",
+    "titulo": "Cien años de soledad",
+    "autor": "Gabriel García Márquez",
+    "isbn": "187450251587",
     "disponible": true
+  },
+  {
+    "id": "3",
+    "titulo": "El Principito",
+    "autor": "Antoine de Saint",
+    "isbn": "2158745201587",
+    "disponible": false
+  },
+  {
+    "id": "4",
+    "titulo": "El alquimista",
+    "autor": "Paulo Coelho",
+    "isbn": "1255487563254",
+    "disponible": false
   }
 ]

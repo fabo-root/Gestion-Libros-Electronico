@@ -1,6 +1,7 @@
 package main
 
 import (
+	"Proyecto-Libros/internal/api"
 	"Proyecto-Libros/internal/gestion"
 	"Proyecto-Libros/internal/libros"
 	"Proyecto-Libros/internal/persistencia"
@@ -64,6 +65,18 @@ func main() {
 			FechaInicio: m["fecha_inicio"].(string), FechaVence: m["fecha_vence"].(string), Estado: m["estado"].(string),
 		})
 	}
+
+	// ==========================================
+	// INICIAR EL SERVIDOR WEB EN SEGUNDO PLANO
+	// ==========================================
+	// La palabra "go" en Go significa "ejecuta esto en un hilo separado".
+	// Así, el servidor web se enciende, pero el programa NO se congela;
+	// sigue bajando para mostrarte el menú de la consola.
+	go api.IniciarServidor("8080", &listaDeLibros, &listaUsuarios, &listaPrestamos, gestorLibros, gestorUsuarios, gestorPrestamos)
+
+	// (Un pequeño aviso para ti)
+	fmt.Println("Presiona Enter para ver el menú de consola...")
+	lector.ReadString('\n') // Pausa para que veas que el servidor encendió
 
 	// ==========================================
 	// BUCLE PRINCIPAL DEL MENÚ
